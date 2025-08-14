@@ -126,9 +126,8 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## 📞 Contact
 
 Pour toute question ou collaboration :
-- LinkedIn : [Votre profil]
-- Email : [Votre email]
-- GitHub : [Votre GitHub]
+- LinkedIn : [https://www.linkedin.com/in/lemonnier-guillaume/](https://www.linkedin.com/in/lemonnier-guillaume/)
+- Email : [lemonnier.guillaume.pro@gmail.com](mailto:lemonnier.guillaume.pro@gmail.com)
 
 ---
 
